@@ -1,0 +1,4 @@
+tensorflow>=2.10.0
+gymnasium>=0.27.0
+ale-py>=0.8.1
+numpy>=1.21.0
